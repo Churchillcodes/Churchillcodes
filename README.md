@@ -6,10 +6,10 @@ I'm a Software Development student based in Nairobi, Kenya, passionate about bui
 
 Currently focused on:
 
-* Building full-stack applications with React, Node.js, Express, and MongoDB
-* Learning Python for AI and Machine Learning
-* Participating in the African Technology Forum (ATF) AI Program
-* Preparing for software engineering internships and junior developer opportunities
+- Full-Stack Development
+- Python
+- Artificial Intelligence
+- Cloud Technologies
 
 ---
 
@@ -60,41 +60,8 @@ React • Node.js • Express • MongoDB • Cloudinary
 
 ---
 
-## 📚 Currently Learning
-
-* Python
-* Artificial Intelligence
-* Machine Learning
-* Docker
-* PostgreSQL
-
----
-
 ## 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/churchill-codes)
-
----
-
-## 📊 GitHub Statistics
-
-![](https://github-readme-stats.shion.dev/api?username=Churchillcodes\&theme=dark\&hide_border=false\&show_icons=true)
-
-![](https://streak-stats.demolab.com/?user=Churchillcodes\&theme=dark\&hide_border=false)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Churchillcodes\&theme=dark\&hide_border=false\&layout=compact)
-
----
-
-## 🎯 2026 Goals
-
-* Complete the ATF AI Program
-* Deploy and maintain production applications
-* Secure a software engineering internship
-* Build AI-powered solutions
-* Contribute to open-source projects
-* Strengthen cloud and backend engineering skills
-
----
 
 > Building today. Improving every day. Preparing for opportunities tomorrow.
