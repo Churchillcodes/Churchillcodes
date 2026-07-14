@@ -64,4 +64,7 @@ React • Node.js • Express • MongoDB • Cloudinary
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/churchill-codes)
 
+[![Email](https://img.shields.io/badge/Email-elsiancodes%40gmail.com-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:elsiancodes@gmail.com)
+
 > Building today. Improving every day. Preparing for opportunities tomorrow.
+
